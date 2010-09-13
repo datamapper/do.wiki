@@ -278,3 +278,16 @@ You should now be able to step-through, over and into code.
 Where to Start
 
 if you're interested in contributing, check out the todo.
+
+h2. Memory Profiling
+
+First calibrate: Profile | Advanced Commands | Run Profiler Calibration
+
+Then Profile > Attach Profiler...
+
+Profile as an external application. The wizard will present you with a command option which you will need to prepend to attach the profiler:
+<code><pre>
+jruby -J-agentpath:/var/folders/c0/c0jbFAI0FUuydYxeYJcG-++++TI/-Tmp-/NBProfiler5944349626242268481.link/deployed/jdk16/mac/libprofilerinterface.jnilib=/var/folders/c0/c0jbFAI0FUuydYxeYJcG-++++TI/-Tmp-/NBProfiler5944349626242268481.link,5140 -S rake spec
+</pre></code>
+
+See http://netbeans.org/kb/articles/nb-profiler-uncoveringleaks_pt1.html
