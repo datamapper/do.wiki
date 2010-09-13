@@ -9,16 +9,14 @@ Secondly, having a working "code spike" gives us something to use as a reference
 
 Thirdly, any non-technical issues can usually be resolved more quickly when actual working code is available.
 
+h2. Current Status
+
+Phase 1 is not yet complete.
+
+* Arel passes all specs with SQLite3, MySQL and PosgreSQL.
+
 h2. Outstanding Issues
 
-h3. Binary Quoting
+h3. ActiveRecord integration (for Phase 1)
 
-Currently ARel's specs require that binary strings are quoted using E'...', while DO does not do this.  However, we think that because DO sets standard_conforming_strings to ON, that this isn't necessary. (confirmation will be needed on this)
-
-h3. Arel Spec output
-
-The specs are currently failing for PostgreSQL only:
-
-* "SQLite3":http://gist.github.com/302960 -- 183 examples, 0 failures, 1 pending
-* "MySQL":http://gist.github.com/302959 -- 183 examples, 0 failures, 1 pending
-* "PostgreSQL":http://gist.github.com/302962 -- 183 examples, 12 failures, 1 pending
+Work is still needed to update AR to work with the DO API. It has some code that uses the driver directly, and we need to update that code so that it uses the DO API instead.
