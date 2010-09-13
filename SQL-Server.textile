@@ -1,0 +1,3 @@
+"README":http://github.com/datamapper/do/blob/master/do_sqlserver/README.markdown
+
+"Installation Instructions":http://github.com/datamapper/do/blob/master/do_sqlserver/INSTALL.markdown
