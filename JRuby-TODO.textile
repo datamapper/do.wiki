@@ -1,4 +1,3 @@
-
 * Continuous Integration (see issue #"1090":http://datamapper.lighthouseapp.com/projects/20609/tickets/1090-ci-only-running-dm-core-specs-with-inmemory-adapter-on-jruby#ticket-1090-6)
   ** Get a CI setup on Windows, as well as *NIX (Linux).
   ** Test against at least two versions of JRuby (current production, "next").
@@ -10,7 +9,7 @@
   ** Run Checkstyle and fix code style - Pietia 
   ** Rename variables(parameters) that names are uninformative - Pietia
   ** Add Maven tasks for running metrics tool - Pietia
-    ** Fix checkstyle so that maven no longer requires install of do_jdbc, do_jdbc-tools (not sure if this is possible) - done Kristian
+    ** -Fix checkstyle so that maven no longer requires install of do_jdbc, do_jdbc-tools (not sure if this is possible)- done Kristian
 
 * Specs:
    ** Enhance specs:
@@ -26,7 +25,7 @@
 
 * Better, more robust URI handling
   ** test JDBC style URIs and DO style URIs - Kristian
-  ** possibly also test connection with JNDI for all Drivers. - done mkristian
+  ** -possibly also test connection with JNDI for all Drivers.- done mkristian
   ** warn if parameters override (use encoding instead of charSet)
 
 * Optimisations
