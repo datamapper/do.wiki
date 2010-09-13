@@ -13,7 +13,7 @@ h2. Current Status
 
 Phase 1 is not yet complete.
 
-* Arel passes all specs with SQLite3, MySQL and PosgreSQL.
+* Arel passes all specs with SQLite3, MySQL and PostgreSQL.
 
 h2. Outstanding Issues
 
