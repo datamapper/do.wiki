@@ -1,17 +1,19 @@
-
 - Continuous Integration:
   - Get a CI setup on Windows, as well as *NIX (Linux).
   - Test against at least two versions of JRuby (current production, "next").
 
 - Code Cleanup:
   - Fix Javadocs and document.
-  - Run Findbugs and update
-  - Run Checkstyle and fix code style
+  - Run Findbugs and update - Pietia
+  - Run PMD and update - Pietia
+  - Run Checkstyle and fix code style - Pietia 
+  - Rename variables(parameters) that names are uninformative - Pietia
+  - Add Maven tasks for running metrics tool - Pietia
     - Fix checkstyle so that maven no longer requires install of do_jdbc, do_jdbc-tools (not sure if this is possible).
 
 - Specs:
    - Enhance specs:
-     - Spec boundaries (Fixnum, Bignum, Text field boundaries) to ensure typecasting is working correctly.
+     - Spec boundaries (Fixnum, Bignum, Text field boundaries) to ensure typecasting is working correctly. - Pietia
 
 - Documentation
   - Get DataObjects website up and running.
@@ -27,6 +29,7 @@
   - warn if parameters override (use encoding instead of charSet)
 
 - Optimisations
+  - run VisualVM or other profiler to detect memory leaks - Pietia
   - investigate PreparedStatement caching - and make sure that its working as expected for all Drivers.
   - investigate creating non-PreparedStatement implementation:
     - would need to delegate to JDBC Driver implementations for quoting (via reflection, or compiling against JDBC drivers.
