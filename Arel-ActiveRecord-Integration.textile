@@ -7,7 +7,7 @@ Please note the reason for doing this in two stages, and not just doing everythi
 
 Secondly, having a working "code spike" gives us something to use as a reference point when writing the adapters. 
 
-Thirdly any non-technical issues can usually be resolved more quickly when actual working code is available.
+Thirdly, any non-technical issues can usually be resolved more quickly when actual working code is available.
 
 h2. Outstanding Issues
 
