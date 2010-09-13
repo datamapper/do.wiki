@@ -1,10 +1,18 @@
 Integration of ARel/ActiveRecord with DataObjects will likely be done over two phases:
 
-1. Update ARel and ActiveRecord to work with DataObjects, and pass all specs. This will be the proof of concept that DO can work with AR.
-2. Create any adapters that are necessary to allow ARel/ActiveRecord to work with DO while supporting the existing API. (so that existing drivers can also work with AR)
+# Update ARel and ActiveRecord to work with DataObjects, and pass all specs. This will be the proof of concept that DO can work with AR.
+# Create any adapters that are necessary to allow ARel/ActiveRecord to work with DO while supporting the existing API. (so that existing drivers can also work with AR)
 
 h2. Outstanding Issues
 
 h3. Binary Quoting
 
 Currently ARel's specs require that binary strings are quoted using E'...', while DO does not do this.  However, we think that because DO sets standard_conforming_strings to ON, that this isn't necessary. (confirmation will be needed on this)
+
+h3. Arel Spec output
+
+The specs are currently failing for all supported drivers, but the number of remaining failures is quite small:
+
+* "SQLite3":http://gist.github.com/302960 -- 183 examples, 2 failures, 1 pending
+* "MySQL":http://gist.github.com/302959 -- 183 examples, 1 failure, 1 pending
+* "PostgreSQL":http://gist.github.com/302962 -- 183 examples, 12 failures, 1 pending
