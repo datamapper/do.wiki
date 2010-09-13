@@ -11,8 +11,8 @@ Currently ARel's specs require that binary strings are quoted using E'...', whil
 
 h3. Arel Spec output
 
-The specs are currently failing for all supported drivers, but the number of remaining failures is quite small:
+The specs are currently failing for PostgreSQL only:
 
-* "SQLite3":http://gist.github.com/302960 -- 183 examples, 2 failures, 1 pending
+* "SQLite3":http://gist.github.com/302960 -- 183 examples, 0 failures, 1 pending
 * "MySQL":http://gist.github.com/302959 -- 183 examples, 1 failure, 1 pending
 * "PostgreSQL":http://gist.github.com/302962 -- 183 examples, 12 failures, 1 pending
