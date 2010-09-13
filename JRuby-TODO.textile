@@ -1,0 +1,35 @@
+
+- Continuous Integration:
+  - Get a CI setup on Windows, as well as *NIX (Linux).
+  - Test against at least two versions of JRuby (current production, "next").
+
+- Code Cleanup:
+  - Fix Javadocs and document.
+  - Run Findbugs and update
+  - Run Checkstyle and fix code style
+    - Fix checkstyle so that maven no longer requires install of do_jdbc, do_jdbc-tools (not sure if this is possible).
+
+- Specs:
+   - Enhance specs:
+     - Spec boundaries (Fixnum, Bignum, Text field boundaries) to ensure typecasting is working correctly.
+
+- Documentation
+  - Get DataObjects website up and running.
+  - Publish Javadocs for Java API somewhere.
+  - Publish YARD docs.
+  - Enhance Wiki.
+  - Link wiki pages to READMEs, and vice-versa.
+  - Document connecting (URL styles, available URL parameters, etc.) in READMEs
+
+- Better, more robust URI handling
+  - test JDBC style URIs and DO style URIs
+  - possibly also test connection with JNDI for all Drivers.
+  - warn if parameters override (use encoding instead of charSet)
+
+- Optimisations
+  - investigate PreparedStatement caching - and make sure that its working as expected for all Drivers.
+  - investigate creating non-PreparedStatement implementation:
+    - would need to delegate to JDBC Driver implementations for quoting (via reflection, or compiling against JDBC drivers.
+    - OR could use FFI + C API for quoting.
+    - OR could implement quoting ourselves!
+  - ask Headius' help for an "optimisation pass".
