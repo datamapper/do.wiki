@@ -1,7 +1,5 @@
 "README":http://github.com/datamapper/do/blob/master/do_sqlite3/README.markdown
 
-h2. Ruby 1.9, on Windows
-
 For Ruby 1.9 you can build the "next" branch from the github repository.
 You need to have Cygwin (for @wget@, @curl@ and @unzip@ executables) as well as Mingw. Both installations bin directories must be on the path.
 
