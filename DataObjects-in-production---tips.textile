@@ -1,0 +1,14 @@
+h1. MRI
+
+h1. Jruby
+
+h2. server / client mode
+
+Java and Jruby offer two modes of running applications. Client mode should be used only in prototyping. In other cases server mode is preferred. Adding "--server" parameter turns on additional optimizations in JVM and performance in long-life applications should be better than using default ("--client") mode.
+
+Running specs using server mode:
+<pre><code>
+jruby --server -S rake spec 
+</code></pre>
+
+"Sample performance comparison of using client and server modes":http://gist.github.com/229449
