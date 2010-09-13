@@ -21,6 +21,8 @@ cd jruby
 ant
 </code></pre>
 
+h3. Configure your PATH
+
 Then, you'll need to ensure your PATH is set up correctly.
 
 <pre><code>
@@ -31,6 +33,14 @@ export PATH
 </code></pre>
 
 It's also a good idea to ensure the JAVA_HOME environment variable is properly set. Examples: Mac OS 10.5 Leopard Default Java/JDK 5
+
+Also make sure the JDK and javac are in the PATH.
+
+http://java.sun.com/javase/6/webnotes/install/jdk/install-windows.html
+
+If you get the "not recognized as an internal or external command" error, add the
+path to the ruby bin directory(e.g. c:\ruby\bin) to the system PATH environment
+variable(Control Panel -> System -> Advanced System Settings).
 
 <pre><code>
 export JAVA_HOME=/System/Library/Frameworks/JavaVM.framework/Versions/1.5/Home
