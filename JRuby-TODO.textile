@@ -9,7 +9,7 @@
   - Run Checkstyle and fix code style - Pietia 
   - Rename variables(parameters) that names are uninformative - Pietia
   - Add Maven tasks for running metrics tool - Pietia
-    - Fix checkstyle so that maven no longer requires install of do_jdbc, do_jdbc-tools (not sure if this is possible).
+    - Fix checkstyle so that maven no longer requires install of do_jdbc, do_jdbc-tools (not sure if this is possible) - done Kristian
 
 - Specs:
    - Enhance specs:
@@ -24,8 +24,8 @@
   - Document connecting (URL styles, available URL parameters, etc.) in READMEs
 
 - Better, more robust URI handling
-  - test JDBC style URIs and DO style URIs
-  - possibly also test connection with JNDI for all Drivers.
+  - test JDBC style URIs and DO style URIs - Kristian
+  - possibly also test connection with JNDI for all Drivers. - done mkristian
   - warn if parameters override (use encoding instead of charSet)
 
 - Optimisations
