@@ -1,6 +1,6 @@
 * Continuous Integration
   ** Get a CI setup on Windows, as well as *NIX (Linux).
-  ** Test against at least two versions of JRuby (current production, "next").
+  ** -Test against at least two versions of JRuby (current production, "next").-
 
 * Code Cleanup:
   ** Fix Javadocs and document.
