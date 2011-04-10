@@ -1,12 +1,10 @@
 [README](http://github.com/datamapper/do/blob/master/do_sqlserver/README.markdown)
 
-Installation
-============
+## Installation
 
 [Installation Instructions](http://github.com/datamapper/do/blob/master/do_sqlserver/INSTALL.markdown)
 
-Troubleshooting Installation
-============================
+## Troubleshooting Installation
 
     [IM002][unixODBC][Driver Manager]Data source name not found, and no default driver specified
 
