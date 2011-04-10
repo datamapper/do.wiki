@@ -4,7 +4,7 @@
 
 ## Connecting with SSL
 
-In order to connect to a server with SSL, the DataMapper setup must be given an :ssl option containing a hash of ssl information.  For example, let's say you had the following connection:
+In order to connect to a server with SSL, the DataMapper setup must be given an `:ssl` option containing a hash of ssl information.  For example, let's say you had the following connection:
 
 ```ruby
 DataMapper.setup(:default, 
