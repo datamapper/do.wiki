@@ -1,4 +1,4 @@
-* Continuous Integration (see issue #"1090":http://datamapper.lighthouseapp.com/projects/20609/tickets/1090-ci-only-running-dm-core-specs-with-inmemory-adapter-on-jruby#ticket-1090-6)
+* Continuous Integration
   ** Get a CI setup on Windows, as well as *NIX (Linux).
   ** Test against at least two versions of JRuby (current production, "next").
 
