@@ -1,6 +1,8 @@
-h1. Contribute To the JRuby Effort
+Contribute To the JRuby Effort
+-------------------------------
 
-h2. Setting up the Test Environment
+Setting up the Test Environment
+===============================
 
 Setting up JRuby in your environment should not be difficult. This page contains sample instructions for installing JRuby, although you are advised to read the JRuby wiki for more comprehensive information.
 
@@ -8,7 +10,8 @@ You have a choice of downloading either the source or binary distributions (see 
 
 To install JRuby for all users on your system, these instructions assume /usr/local/jruby as the install destination. If you just want to install for your user account, replace with /Users/yourname/jruby as appropriate.
 
-h3. From Source
+From Source
+===========
 
 <pre><code>
 cd /usr/local
@@ -21,7 +24,8 @@ cd jruby
 ant
 </code></pre>
 
-h3. Other ways of installing JRuby
+Other ways of installing JRuby
+==============================
 
 * If you're using Windows, then a binary Installer is now available.
 * Binaries are also available for Linux and Mac OS X. Just unzip/untar and ensure your PATH is correctly configured.
@@ -31,7 +35,8 @@ rvm install jruby; rvm use jruby
 rvm install jruby-head; rvm use jruby-head
 </code></pre>
 
-h3. Configure your PATH
+Configure your PATH
+===================
 
 Then, you'll need to ensure your PATH is set up correctly.
 

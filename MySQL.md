@@ -1,4 +1,4 @@
-"README":http://github.com/datamapper/do/blob/master/do_mysql/README.markdown
+[README](http://github.com/datamapper/do/blob/master/do_mysql/README.markdown)
 
 
 Connecting with SSL
@@ -30,4 +30,4 @@ DataMapper.setup(:default,
 )
 </code></pre>
 
-Note:  the @:ssl_ca@, @:client_key@, and @:client_cert@ are all required.  Optionally, two other hash parameters are also avaliable: @:ca_path@ and @:cipher@.
+Note:  the `:ssl_ca`, `:client_key`, and `:client_cert` are all required.  Optionally, two other hash parameters are also avaliable: `:ca_path` and `:cipher`.

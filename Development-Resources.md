@@ -1,0 +1,1 @@
+[Comparison of different SQL implementations](http://troels.arvin.dk/db/rdbms/)

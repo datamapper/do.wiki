@@ -1,8 +1,10 @@
-h2. As part of the DataMapper project
+As part of the DataMapper project
+---------------------------------
 
-Check out the "DataMapper Project Roadmap":http://wiki.github.com/datamapper/dm-core/roadmap
+Check out the [DataMapper Project Roadmap](http://wiki.github.com/datamapper/dm-core/roadmap)
 
-h2. DataObjects features
+DataObjects features
+====================
 
 Possible features for inclusion in future versions of DataObjects are written up in our high-level "TODO":http://github.com/datamapper/do/blob/master/TODO.markdown in the repository root.
 
