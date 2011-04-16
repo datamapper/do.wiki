@@ -1,0 +1,23 @@
+  # 5e941471608605a46513948328f34809e827aa99 is current master @ 201102201804-08
+  |---------------+-----------------+--------+----------+----------+----------+-----------+-------+----------|
+  | OS            | intepreter      | do.git | mysql    | sqlite3  | postgres | do_hsqldb | do_h2 | do_derby |
+  |---------------+-----------------+--------+----------+----------+----------+-----------+-------+----------|
+  | linux-i386    | ruby 1.8.7-p334 | 5e9414 | X        | X        | X        |           |       |          |
+  |               | ruby 1.9.2-p180 | 5e9414 | X        | X        | X        |           |       |          |
+  |               | rbx 1.2.1       | 5e9414 | X        | X        | X        |           |       |          |
+  |               | jruby 1.5.6     | 5e9414 | X        | X        | X        | X         | X     | X        |
+  |               | jruby 1.6.0rc2  | 5e9414 | X        | X        | X        | X         | X     | X        |
+  | linux-x86_64  | ruby 1.8.7-p334 | 5e9414 | X (pass) | X (pass) | X (pass) |           |       |          |
+  |               | ruby 1.9.2-p180 | 5e9414 | X (pass) | X (pass) | X (pass) |           |       |          |
+  |               | rbx 1.2.1       | 5e9414 | X (pass) | X (pass) | X (pass) |           |       |          |
+  |               | jruby 1.5.6     | 5e9414 | X (**)   | X (**)   | X (**)   | X         | X     | X        |
+  |               | jruby 1.6.0rc2  | 5e9414 | X (**)   | X (**)   | X (**)   | X         | X     | X        |
+  | darwin-x86_64 | ruby 1.8.7-p334 | 5e9414 | X (pass) | X (pass) | X (pass) |           |       |          |
+  |               | ruby 1.9.2-p180 | 5e9414 | X (pass) | X (pass) | X (pass) |           |       |          |
+  |               | rbx 1.2.1       | 5e9414 | X (pass) | X (pass) | X (pass) |           |       |          |
+  |               | jruby 1.5.6     | 5e9414 | X        | X        | X        | X         | X     | X        |
+  |               | jruby 1.6.0rc2  | 5e9414 | X        | X        | X        | X         | X     | X        |
+  |               |                 |        |          |          |          |           |       |          |
+  |---------------+-----------------+--------+----------+----------+----------+-----------+-------+----------|
+
+ - jruby results have fails dbussink and jpr5 think are not fatal, but a little more time is needed to clean up the tests.  I think dbussink asserted we could ship with the fail(s) they have.
