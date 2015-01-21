@@ -45,7 +45,7 @@ DataMapper.setup(:default,
   :host     => 'secure.science.org', 
   :database => 'experiments',
   :ssl => { 
-    :ssl_ca      => '/etc/mysql/ssl/ca-cert.pem', 
+    :ca_cert     => '/etc/mysql/ssl/ca-cert.pem', 
     :client_key  => '/etc/mysql/ssl/client-key.pem',
     :client_cert => '/etc/mysql/ssl/client-cert.pem'}
   )
